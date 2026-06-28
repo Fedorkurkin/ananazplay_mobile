@@ -1,0 +1,18 @@
+name: AnanazPlay
+options:
+  bundleIdPrefix: ru.ananazplay
+targets:
+  AnanazPlay:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - AnanazPlay
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: ru.ananazplay.launcher
+      MARKETING_VERSION: "0.1.0"
+      CURRENT_PROJECT_VERSION: "1"
+      INFOPLIST_FILE: AnanazPlay/Info.plist
+      SWIFT_VERSION: "5.9"
+    info:
+      path: AnanazPlay/Info.plist
